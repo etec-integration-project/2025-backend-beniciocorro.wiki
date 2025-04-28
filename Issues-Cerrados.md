@@ -1,2 +1,2 @@
-# Issues Cerrados - Servicio MercadoPago
+# Issues Cerrados 
 

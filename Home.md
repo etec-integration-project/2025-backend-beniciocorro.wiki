@@ -1,6 +1,6 @@
-# UM Tesorería MercadoPago Service Wiki
+# Benicio's Wiki
 
-Bienvenido a la Wiki del servicio de integración con MercadoPago de UM Tesorería.
+Welcome to the amazing Benicio Wiki yes, yes.
 
 ## Navegación Rápida
 

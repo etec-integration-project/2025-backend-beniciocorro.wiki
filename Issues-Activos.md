@@ -1,4 +1,4 @@
-# Issues Activos - Servicio MercadoPago
+# Issues Activos 
 
 ## #1: Agregar Documentación Automática Basada en Cambios en Milestones, Issues y Pull Requests de GitHub
 **Creado:** 2025-04-28T12:56:11+00:00
